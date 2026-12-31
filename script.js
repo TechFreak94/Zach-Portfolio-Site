@@ -1,4 +1,4 @@
-/* Zachary Beauchamp — portfolio interactions
+/* Zach Beauchamp — portfolio interactions
    Vanilla JavaScript, no dependencies. */
 (() => {
   'use strict';
