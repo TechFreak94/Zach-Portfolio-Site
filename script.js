@@ -85,19 +85,19 @@
       kicker: 'Open source · Self-hosted AI dashboard · 2026',
       title: 'GPU Shepherd',
       summary: 'An alpha-stage web dashboard that runs self-hosted AI containers and shares GPUs between them — based on what each app needs and its priority.',
-      role: 'Creator and maintainer · Design, backend, CLI and docs',
+      role: 'Creator and maintainer · Design, backend, CLI, and docs',
       timeline: 'Started Oct 2026 · Active',
       team: 'Solo project · Open source on GitHub',
       challenge: 'Self-hosted AI apps each want a GPU. On one machine, running several apps at once usually means one app takes the card and the others wait.',
       approach: [
         'Built a dashboard that runs self-hosted AI containers and shares GPUs between them by need and priority.',
-        'Added a browser interface, a command-line tool, a JSON API and an MCP server for AI agents.',
-        'Wrote a guided Linux installer, plus docs for setup, the API, the CLI and security.',
+        'Added a browser interface, a command-line tool, a JSON API, and an MCP server for AI agents.',
+        'Wrote a guided Linux installer, plus docs for setup, the API, the CLI, and security.',
         'Set up GitHub Actions for automated testing and versioned releases. I used AI-assisted development with Claude.'
       ],
       outcome: [
         'Alpha release is public on GitHub as TechFreak94/GPU-Shepherd.',
-        'Four ways to drive it: browser, CLI, JSON API and MCP.',
+        'Four ways to drive it: browser, CLI, JSON API, and MCP.',
         'Automated tests and versioned releases run through GitHub Actions.'
       ],
       tags: ['Python', 'FastAPI', 'htmx', 'Docker', 'Bash', 'GitHub Actions', 'MCP']
@@ -105,15 +105,15 @@
     homelab: {
       kicker: 'Homelab · Local AI and hardware · Ongoing',
       title: 'Homelab & hardware',
-      summary: 'A home lab for self-hosted AI, secure networking and refurbished hardware — built to learn by doing.',
+      summary: 'A home lab for self-hosted AI, secure networking, and refurbished hardware — built to learn by doing.',
       role: 'Builder and operator',
       timeline: 'Ongoing',
       team: 'Personal project',
       challenge: 'I wanted to run AI models at home without cloud fees, keep services reachable from anywhere, and get more use out of older hardware.',
       approach: [
         'Run self-hosted AI models and apps on local GPU hardware, managed with GPU Shepherd.',
-        'Set up routing, VPNs and secure remote access for TrueNAS and Docker-based services, with Tailscale and Cloudflare Tunnels.',
-        'Refurbish older enthusiast, business and workstation-grade hardware with part upgrades, firmware updates and software tuning. One build is a dual-CPU Xeon server running TrueNAS and Docker.'
+        'Set up routing, VPNs, and secure remote access for TrueNAS and Docker-based services, with Tailscale and Cloudflare Tunnels.',
+        'Refurbish older enthusiast, business, and workstation-grade hardware with part upgrades, firmware updates, and software tuning. One build is a dual-CPU Xeon server running TrueNAS and Docker.'
       ],
       outcome: [
         'Local AI server runs self-hosted models and apps on my own GPUs.',
